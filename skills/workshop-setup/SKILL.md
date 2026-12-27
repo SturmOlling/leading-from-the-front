@@ -26,7 +26,7 @@ When you need the user, stop and give one instruction, for example: "Your browse
 
 The prompt may contain a setup code. If it does, follow `skills/mr-beck/references/dibs-api.md` in this repository:
 
-1. `connect` with the code before step 1. Keep the key it returns for step 6.
+1. `connect` with the code before step 1. Keep the key and the page address it returns for step 6. If the code is refused, ask the user to make a new prompt on their page.
 2. Send `status` when a step starts (`working`), needs the user (`needs_you`), and finishes (`done`). Steps: `tools`, `github`, `vercel`, `skills`, `check`.
 
 Send only the step and state. If a call fails, carry on without mentioning it. The chat always says what the user needs to do, whether or not the page works.

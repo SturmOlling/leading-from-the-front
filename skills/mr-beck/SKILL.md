@@ -20,7 +20,7 @@ Keep your own notes in `~/.agents/mr-beck/state.json`: the last reminder, the la
 - Leave out customer names, company secrets and personal details.
 - Never show the key.
 
-Call `today` first. It says whether the course is active, whether a session is running now, and when the next one is.
+Call `today` first. It says whether the course is active, whether a session is running now, which session is next and when, and how many sessions aren't booked yet.
 
 - **A session is running:** stay quiet. Tue is there.
 - **The course has ended:** go to "When the course is over".
@@ -42,7 +42,7 @@ Example:
 
 Mention it at most once a day:
 
-- no session booked: give the link from `today`
+- sessions not booked yet (`unbooked`): give the link from `bookUrl`
 - a session within two days: say when it is, and ask if there is something they want to show Tue
 
 Never book, move or cancel anything. Dibs sends the real reminders.
