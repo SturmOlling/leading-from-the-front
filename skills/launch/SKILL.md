@@ -17,10 +17,11 @@ Read the changes since the last launch. Stop and explain in plain words if you f
 - customer data, or personal details about someone other than the user
 - confidential company material
 - something that will cost money or contact other people once it is live
-- payment, ads or sales, while the Vercel account is on Hobby. Hobby is only for personal, non-commercial use, and Vercel can take the site down. Explain that it needs Pro or another host before it goes live. Trying it with test payments on their own computer is fine
 - a large deletion the user hasn't asked for
 
 Make sure `.env` files, keys and `.vercel` are ignored by Git and not uploaded.
+
+**Payment.** If this launch adds payment, sales or ads for the first time, and the Vercel account is on Hobby, warn once and carry on. For example: "Heads up: Vercel's free plan is only for personal, non-commercial use, and Vercel can take a site down without notice. That's fine while you try things out, but as the business becomes real, move to the paid plan." Don't warn again for the same project.
 
 ## 2. Check that it works
 
