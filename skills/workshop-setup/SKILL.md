@@ -105,10 +105,26 @@ If the deletion fails, tell the user the project name and that it is still onlin
 
 ## 8. Finish
 
-Check that both skills can be read through each provider's path. Then write at most five lines:
+Check that both skills can be read through each provider's path.
 
-- everything is ready, or exactly what is missing
-- publishing was tested with an empty page, which is deleted again
-- restart the agent session once (command palette, **Restart agent session**), so the new skills appear
+Then end with the message below, in the user's language, word for word. Write nothing before or after it. Don't add a summary, technical words or ideas for what to build. Building is the user's move.
 
-End there. Don't suggest what to build. That is the user's move.
+If something is missing, replace the first two lines with "Almost ready." / "Næsten klar." and one plain line per missing thing that says what the user or Tue needs to do. Keep the last line.
+
+Dansk:
+
+```text
+Din computer er klar til kurset.
+GitHub og Vercel er forbundet, og dine skills til kurset er installeret. Jeg har prøvet at lægge en tom side online og har slettet den igen.
+Når du vil bygge noget, så start en ny chat. Det er dér, dine nye skills virker.
+```
+
+English:
+
+```text
+Your computer is ready for the course.
+GitHub and Vercel are connected, and your course skills are installed. I put an empty test page online and deleted it again.
+When you want to build something, start a new chat. That's where your new skills work.
+```
+
+If the user asks about the new chat, say that a new chat loads the new skills, and that this chat can be closed.
